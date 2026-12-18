@@ -1,0 +1,46 @@
+{
+ "drills": [
+  {
+   "corner": "front-left",
+   "sets": 4,
+   "reps": 12,
+   "seconds": 30,
+   "rest": 20
+  },
+  {
+   "corner": "front-right",
+   "sets": 4,
+   "reps": 12,
+   "seconds": 30,
+   "rest": 20
+  },
+  {
+   "corner": "mid-left",
+   "sets": 3,
+   "reps": 14,
+   "seconds": 35,
+   "rest": 25
+  },
+  {
+   "corner": "mid-right",
+   "sets": 3,
+   "reps": 14,
+   "seconds": 35,
+   "rest": 25
+  },
+  {
+   "corner": "back-left",
+   "sets": 4,
+   "reps": 10,
+   "seconds": 40,
+   "rest": 30
+  },
+  {
+   "corner": "back-right",
+   "sets": 4,
+   "reps": 10,
+   "seconds": 40,
+   "rest": 30
+  }
+ ]
+}
